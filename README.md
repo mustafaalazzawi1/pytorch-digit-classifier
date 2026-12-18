@@ -4,7 +4,7 @@
 
 A small image-classification experiment: train a **4,810-parameter PyTorch MLP** on 8×8 handwritten digits, compare it with logistic regression, and inspect its mistakes. The repository includes the original dataset files, trained JSON weights, every test prediction, and scripts to reproduce the results on a CPU.
 
-[Explore the interactive results](https://mustafa-al-azzawi-portfolio.mustafaalazzawi.chatgpt.site/digit-classifier) · [Method and limitations](docs/METHOD.md) · [Interview notes](docs/INTERVIEW-NOTES.md)
+[Explore the interactive results](https://mustafa-al-azzawi-portfolio.mustafaalazzawi.chatgpt.site/digit-classifier) · [Method and limitations](docs/METHOD.md)
 
 ## Recorded results
 
@@ -76,7 +76,7 @@ GitHub Actions runs these checks and a fresh fixed-seed training run with read-o
 
 This is a small learning and portfolio project, not a production recognition service. It has one dataset and seed, no calibrated uncertainty, no cross-validation study and no real-world handwriting evaluation. Later experiments should use a fresh holdout when making decisions based on these published errors.
 
-Prepared for **Mustafa Al Azzawi** with Codex assistance, following his choice of a simple PyTorch classifier with measured results and error analysis. The scripts and reported experiment were executed in the assistant’s Linux environment. This is an independent personal portfolio project.
+Mustafa Al Azzawi chose the classification task and the focus on error analysis. Codex assisted with implementation and ran training and verification on Linux.
 
 Data: Alpaydin, E. & Kaynak, C. (1998), *Optical Recognition of Handwritten Digits*, UCI Machine Learning Repository, [DOI: 10.24432/C50P49](https://doi.org/10.24432/C50P49), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Dataset provenance and transformations](data/README.md).
 

@@ -27,6 +27,6 @@ The exported browser network is checked against every saved PyTorch prediction. 
 - The test set is now public and inspected. Future model decisions informed by these errors need a new untouched evaluation set.
 - A worthwhile next experiment is a predeclared multi-seed comparison with a small CNN and an independent dataset, not a claim that more layers must improve accuracy.
 
-## Files to explain in an interview
+## Code structure
 
 `dataset.py` fixes the data boundaries. `train.py` handles optimization and validation-based checkpoint selection. `model.py` defines the network and safe JSON tensor serialization. `verify_artifacts.py` recomputes recorded evidence. `web/inference.mjs` performs the same forward pass in a browser. Tests cover failure cases as well as the valid path.
